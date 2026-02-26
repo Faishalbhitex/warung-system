@@ -12,6 +12,7 @@ mainv3
 main.go
 *.exe
 *.out
+img/
 
 # ==============================
 # Log Files
