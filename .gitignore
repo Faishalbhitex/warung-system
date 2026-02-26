@@ -1,0 +1,48 @@
+# ==============================
+# Environment & Secrets
+# ==============================
+.env
+*.env.local
+
+# ==============================
+# Binary & Compiled Output
+# ==============================
+warung-bot
+mainv3
+main.go
+*.exe
+*.out
+
+# ==============================
+# Log Files
+# ==============================
+*.log
+logs/
+
+# ==============================
+# AI Vibe Code Context Files
+# (session-specific, tidak perlu di repo)
+# ==============================
+QWEN.md
+GEMINI.md
+MEMORY.md
+CURRENT_PLAN.md
+ISSUE.md
+SUMMARY_PROJECT.md
+
+# ==============================
+# OS & Editor
+# ==============================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ==============================
+# Go Test Cache
+# ==============================
+*.test
+coverage.out
+coverage.html
